@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Resume Analyzer</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🤖 AI Resume Analyzer</h1>
+    <p class="subtitle">Upload your resume and paste a job description to see how well you match.</p>
+
+    <form id="analyzeForm">
+        <div class="form-group">
+            <label for="resume">Upload Resume (PDF / DOCX / TXT)</label>
+            <input type="file" id="resume" name="resume" accept=".pdf,.docx,.txt" required>
+        </div>
+
+        <div class="form-group">
+            <label for="job_description">Paste Job Description</label>
+            <textarea id="job_description" name="job_description" rows="8"
+                placeholder="Paste the full job description here..." required></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn">Analyze Resume</button>
+    </form>
+
+    <div id="loading" class="hidden">Analyzing... ⏳</div>
+
+    <div id="results" class="hidden">
+        <h2>Results</h2>
+
+        <div class="score-box">
+            <div class="score-circle" id="scoreCircle">0%</div>
+            <p>Match Score</p>
+        </div>
+
+        <div class="skills-section">
+            <div class="skills-col">
+                <h3>✅ Matched Skills</h3>
+                <ul id="matchedSkills"></ul>
+            </div>
+            <div class="skills-col">
+                <h3>⚠️ Missing Skills</h3>
+                <ul id="missingSkills"></ul>
+            </div>
+        </div>
+
+        <div class="suggestions-section">
+            <h3>💡 Suggestions</h3>
+            <ul id="suggestions"></ul>
+        </div>
+    </div>
+
+    <div id="errorBox" class="hidden error"></div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

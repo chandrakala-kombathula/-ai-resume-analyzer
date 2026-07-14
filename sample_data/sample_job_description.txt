@@ -1,0 +1,23 @@
+We are looking for a Software Engineer (Backend) to join our team.
+
+Responsibilities:
+- Design and develop scalable REST APIs using Python and Flask/Django.
+- Work with SQL and NoSQL databases like PostgreSQL and MongoDB.
+- Write clean, testable code and participate in code reviews.
+- Collaborate with frontend developers working in React.
+- Deploy and manage services using Docker, Kubernetes, and AWS.
+- Use Git and CI/CD pipelines for version control and deployment.
+
+Requirements:
+- Strong knowledge of Python, data structures, and algorithms.
+- Experience with REST API design and microservices architecture.
+- Familiarity with SQL, PostgreSQL, and MongoDB.
+- Hands-on experience with Docker and cloud platforms (AWS/Azure/GCP).
+- Understanding of Agile/Scrum methodology.
+- Good communication and problem-solving skills.
+- Bachelor's degree in Computer Science or related field.
+
+Nice to have:
+- Experience with machine learning or data analysis.
+- Knowledge of Kubernetes and Terraform.
+- Exposure to unit testing frameworks like pytest.
